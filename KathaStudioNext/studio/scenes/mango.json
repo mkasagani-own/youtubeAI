@@ -1,0 +1,44 @@
+{
+  "title": "Anandapuram \u2014 The Mango Basket",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "shots": [
+    {
+      "id": "arrival",
+      "duration": 6,
+      "camera": "wide",
+      "boy": {
+        "from": -170,
+        "to": 595,
+        "y": 575,
+        "action": "walk"
+      },
+      "grandfather": {
+        "from": 840,
+        "to": 840,
+        "y": 575,
+        "action": "idle"
+      }
+    },
+    {
+      "id": "conversation",
+      "duration": 6,
+      "camera": "medium",
+      "boy": {
+        "from": 595,
+        "to": 595,
+        "y": 575,
+        "action": "point"
+      },
+      "grandfather": {
+        "from": 840,
+        "to": 840,
+        "y": 575,
+        "action": "nod"
+      }
+    }
+  ],
+  "dialogue": [],
+  "music": null
+}

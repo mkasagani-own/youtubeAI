@@ -1,0 +1,21 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {duration,frameSvg,shotAt,cueAt} from "../src/world.mjs";
+const scene=JSON.parse(fs.readFileSync(new URL("../scenes/mango.json",import.meta.url)));
+assert.equal(duration(scene),12);
+assert.equal(shotAt(scene,5.9).shot.id,"arrival");
+assert.equal(shotAt(scene,6).shot.id,"conversation");
+assert.notEqual(frameSvg(scene,1),frameSvg(scene,2));
+assert.ok(frameSvg(scene,0).includes('viewBox="0 0 1280 720"'));
+assert.equal(cueAt([{character:"boy",start:2,duration:1,mouthCues:[{start:0,end:.5,value:"D"}]}],2.1,"boy"),"D");
+assert.equal(cueAt([],2.1,"boy"),"X");
+console.log("All 7 scene/animation timing checks passed.");
+// Movement direction overrides camera orientation. Idle actors may look at a partner.
+const walkingFace=frameSvg(scene,2);
+assert.ok(walkingFace.includes('data-facing="right"'));
+const reverse=structuredClone(scene);reverse.shots[0].boy.from=1000;reverse.shots[0].boy.to=500;
+assert.ok(frameSvg(reverse,2).includes('data-facing="left" transform="scale(-1 1)"'));
+const conversation=frameSvg(scene,8);
+assert.ok(conversation.includes('data-facing="left"'));
+assert.ok(conversation.includes('data-facing="right"'));
+console.log("Walk direction and partner-facing regressions passed.");

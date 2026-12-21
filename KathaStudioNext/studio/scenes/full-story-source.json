@@ -1,0 +1,2915 @@
+{
+  "title": "ఆనందపురం – మాయమైన మామిడి గంప",
+  "slug": "anandapuram-full",
+  "format": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "captions": "dialogue"
+  },
+  "logline": "The complete eight-chapter mystery: the village follows the missing mango cart, discovers the truth and shares the festival.",
+  "voices": {
+    "narrator": {
+      "voice": "Sulafat"
+    },
+    "arjun": {
+      "voice": "Puck"
+    },
+    "grandpa": {
+      "voice": "Charon"
+    },
+    "maya": {
+      "voice": "Leda"
+    },
+    "kiran": {
+      "voice": "Fenrir"
+    },
+    "lakshmi": {
+      "voice": "Aoede"
+    },
+    "dev": {
+      "voice": "Orus"
+    },
+    "chinni": {
+      "voice": "Zephyr"
+    }
+  },
+  "cast": {
+    "arjun": {
+      "rig": "human",
+      "name": "Arjun",
+      "voice": "arjun",
+      "params": {
+        "age": "child",
+        "build": "slim",
+        "skin": "#b9784d",
+        "hair": "#241b16",
+        "hairStyle": "short",
+        "shirt": "#d4a640",
+        "bottom": "shorts",
+        "pants": "#2f645e",
+        "shoes": "none",
+        "view": "three-quarter"
+      }
+    },
+    "grandpa": {
+      "rig": "human",
+      "name": "Grandfather",
+      "voice": "grandpa",
+      "params": {
+        "age": "elder",
+        "build": "average",
+        "hairStyle": "short",
+        "hair": "#d2c9bc",
+        "skin": "#ae754d",
+        "beard": "short",
+        "top": "shirt",
+        "shirt": "#e1d2b4",
+        "bottom": "trousers",
+        "pants": "#d2c5ab",
+        "scarf": "#a84635",
+        "shoes": "none",
+        "view": "three-quarter"
+      }
+    },
+    "maya": {
+      "rig": "human",
+      "name": "Maya",
+      "voice": "maya",
+      "params": {
+        "age": "child",
+        "build": "slim",
+        "skin": "#bd8a60",
+        "hair": "#241b16",
+        "hairStyle": "braids",
+        "shirt": "#bc5677",
+        "bottom": "skirt",
+        "pants": "#4e4563",
+        "shoes": "none",
+        "view": "three-quarter"
+      }
+    },
+    "kiran": {
+      "rig": "human",
+      "name": "Kiran",
+      "voice": "kiran",
+      "params": {
+        "age": "child",
+        "build": "average",
+        "skin": "#a8714b",
+        "hair": "#241b16",
+        "hairStyle": "curly",
+        "shirt": "#577eae",
+        "bottom": "shorts",
+        "pants": "#a27149",
+        "shoes": "none",
+        "view": "three-quarter"
+      }
+    },
+    "lakshmi": {
+      "rig": "human",
+      "name": "Lakshmi",
+      "voice": "lakshmi",
+      "params": {
+        "age": "adult",
+        "build": "average",
+        "skin": "#bd8555",
+        "hair": "#241b16",
+        "hairStyle": "bun",
+        "shirt": "#a44555",
+        "bottom": "skirt",
+        "pants": "#d59c46",
+        "shoes": "none",
+        "view": "three-quarter",
+        "top": "shirt"
+      }
+    },
+    "dev": {
+      "rig": "human",
+      "name": "Dev",
+      "voice": "dev",
+      "params": {
+        "age": "adult",
+        "build": "average",
+        "skin": "#99603c",
+        "hair": "#241b16",
+        "hairStyle": "short",
+        "shirt": "#427d72",
+        "bottom": "trousers",
+        "pants": "#a38a61",
+        "shoes": "none",
+        "view": "three-quarter",
+        "beard": "short"
+      }
+    },
+    "chinni": {
+      "rig": "badger",
+      "name": "Chinni",
+      "voice": "chinni",
+      "scale": 1.52,
+      "params": {
+        "coat": "#aa572e",
+        "face": "#f6e1bc",
+        "dark": "#6a3029",
+        "leg": "#51322c",
+        "claw": "#bfa37d",
+        "redPanda": true
+      }
+    },
+    "bujji": {
+      "rig": "fox",
+      "name": "Bujji",
+      "scale": 0.88,
+      "params": {
+        "coat": "#926a48",
+        "cream": "#ead8bb",
+        "sock": "#5c4031",
+        "eye": "#553a25",
+        "dog": true
+      }
+    },
+    "deer": {
+      "rig": "deer",
+      "name": "Deer",
+      "scale": 0.68,
+      "params": {
+        "coat": "#b68757",
+        "belly": "#efe4d0",
+        "antlers": 0
+      }
+    },
+    "doe": {
+      "rig": "deer",
+      "name": "Mother deer",
+      "scale": 0.92,
+      "params": {
+        "coat": "#996849",
+        "belly": "#f0dec4",
+        "antlers": 0
+      }
+    }
+  },
+  "sets": {
+    "village": {
+      "kit": "telugu-village",
+      "params": {
+        "seed": 7
+      }
+    },
+    "opening": {
+      "kit": "story-village",
+      "params": {
+        "seed": 7,
+        "variant": "opening"
+      }
+    },
+    "interior": {
+      "kit": "story-village",
+      "params": {
+        "seed": 7,
+        "variant": "interior"
+      }
+    },
+    "lane": {
+      "kit": "story-village",
+      "params": {
+        "seed": 9,
+        "variant": "lane"
+      }
+    },
+    "market": {
+      "kit": "story-village",
+      "params": {
+        "seed": 13,
+        "variant": "market"
+      }
+    },
+    "canal": {
+      "kit": "story-village",
+      "params": {
+        "seed": 22,
+        "variant": "canal"
+      }
+    },
+    "festival": {
+      "kit": "story-village",
+      "params": {
+        "seed": 7,
+        "variant": "festival"
+      }
+    },
+    "kitchen": {
+      "kit": "story-village",
+      "params": {
+        "seed": 7,
+        "variant": "kitchen"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "chapter1",
+      "set": "opening",
+      "time": "morning",
+      "ambience": "auto",
+      "music": {
+        "mood": "wonder",
+        "intensity": 0.37
+      },
+      "actors": {
+        "grandpa": {
+          "at": "x:1130,y:1120",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "arjun": {
+          "at": "x:1300,y:1135",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "chinni": {
+          "at": "x:1500,y:1240",
+          "face": "left",
+          "pose": "sit",
+          "expr": "neutral"
+        },
+        "maya": {
+          "at": "x:1470,y:1120",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "kiran": {
+          "at": "x:1650,y:1155",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "bujji": {
+          "at": "x:1120,y:1235",
+          "face": "right",
+          "pose": "sit",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "chapter1.1",
+          "dur": 17.517,
+          "camera": {
+            "size": "establishing",
+            "on": [],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "పచ్చని పొలాలు, పెంకుటిళ్లు, మామిడి చెట్లతో నిండిన ఆనందపురంలో ఆ రోజు అందరూ ఎంతో ఉత్సాహంగా ఉన్నారు. మరుసటి రోజు గ్రామంలో మామిడి పండ్ల పండుగ. తాతయ్య తన తోటలో పండిన పన్నెండు బంగారు రంగు మామిడి పండ్లను ఒక పెద్ద గంపలో పెట్టాడు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/da9beb248e92.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter1.2",
+          "dur": 9.829,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "grandpa",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "grandpa",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "grandpa",
+              "text": "అర్జున్! ఇవి సాధారణ మామిడి పండ్లు కావు. ఈ సీజన్‌లో మా తోటలో పండిన అత్యంత తీయని పండ్లు. రేపు ఊరందరికీ పంచుదాం.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/d661ed15ebe7.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "grandpa",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter1.3",
+          "dur": 2.961,
+          "camera": {
+            "size": "close",
+            "on": [
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 0,
+              "to": "grandpa"
+            },
+            {
+              "say": "arjun",
+              "text": "తాతయ్యా, నాకు ఒకటి ఇప్పుడే ఇవ్వచ్చు కదా?",
+              "at": 0.15,
+              "expr": "surprised",
+              "audio_asset": "audio/anandapuram/846eea8675bf.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "arjun",
+              "at": 0.7,
+              "name": "shrug"
+            }
+          ]
+        },
+        {
+          "id": "chapter1.4",
+          "dur": 6.427,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "chinni"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "అవును తాతయ్యా! నేను కూడా నాణ్యత పరీక్షిస్తాను. ఒక్కటి కాదు... కనీసం మూడు కావాలి!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/65f09362e1a8.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "wave"
+            }
+          ]
+        },
+        {
+          "id": "chapter1.5",
+          "dur": 4.262,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "maya",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "maya",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "maya",
+              "text": "నీ నాణ్యత పరీక్ష అయిపోయేసరికి గంపలో ఏమీ మిగలదు!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/28f237e8fb57.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "maya",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter1.6",
+          "dur": 3.569,
+          "camera": {
+            "size": "close",
+            "on": [
+              "kiran"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "kiran",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "kiran",
+              "text": "అప్పుడు మనం మామిడి తొక్కల పండుగ చేసుకోవాల్సిందే!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/b8d092c0ac63.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "kiran",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter1.7",
+          "dur": 10.317,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "grandpa",
+              "arjun",
+              "chinni",
+              "maya"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "అందరూ నవ్వారు. తాతయ్య గంపకు ఎర్రని గుడ్డ కప్పి, చిన్న గంట ఉన్న తన పాత తోపుడు బండిపై ఉంచాడు. బండిని వరండా పక్కన తాడుతో కట్టాడు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/66b3c32c4375.wav"
+            },
+            {
+              "do": "emote",
+              "who": "grandpa",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "arjun",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "chinni",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "maya",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "kiran",
+              "at": 0.5,
+              "expr": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "set": "village",
+      "time": "night",
+      "ambience": "auto",
+      "music": {
+        "mood": "mystery",
+        "intensity": 0.28
+      },
+      "actors": {
+        "arjun": {
+          "at": "window_right",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "1.1",
+          "camera": {
+            "size": "establishing",
+            "move": "push-in",
+            "on": []
+          },
+          "dur": 7.4,
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "ఆ రాత్రి వెన్నెల ఊరంతా పరుచుకుంది. అర్జున్ నిద్రపోతుండగా బయట నుంచి ఒక వింత శబ్దం వినిపించింది.",
+              "at": 0.2,
+              "audio_asset": "audio/anandapuram/3e72833cd6fc.wav"
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "camera": {
+            "size": "medium",
+            "on": [
+              "arjun"
+            ]
+          },
+          "dur": 1.8,
+          "beats": [
+            {
+              "sfx": "bell",
+              "at": 0.1,
+              "gain": 1.8,
+              "params": {
+                "f0": 520,
+                "count": 3,
+                "gap": 0.42
+              }
+            },
+            {
+              "do": "emote",
+              "who": "arjun",
+              "at": 0.45,
+              "expr": "surprised"
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "camera": {
+            "size": "full",
+            "on": [
+              "arjun"
+            ],
+            "move": "track"
+          },
+          "dur": 6.8,
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "అర్జున్ కిటికీ దగ్గరకు వెళ్లాడు. దూరంగా బుజ్జి మొరుగుతోంది. ఒక నీడ వేగంగా వీధి వైపు కదిలింది.",
+              "at": 0.1,
+              "audio_asset": "audio/anandapuram/ed6cbea21494.wav"
+            },
+            {
+              "do": "walk",
+              "who": "arjun",
+              "at": 0.5,
+              "to": "night_stop",
+              "speed": 0.83,
+              "face": "right"
+            },
+            {
+              "do": "emote",
+              "who": "arjun",
+              "at": 5.1,
+              "expr": "worried"
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "camera": {
+            "size": "close",
+            "on": [
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "dur": 1.6,
+          "beats": [
+            {
+              "say": "arjun",
+              "text": "ఎవరు అక్కడ?",
+              "at": 0.1,
+              "expr": "worried",
+              "audio_asset": "audio/anandapuram/87d228799d94.wav"
+            }
+          ]
+        },
+        {
+          "id": "1.5",
+          "camera": {
+            "size": "wide",
+            "on": [
+              "arjun",
+              "street_end"
+            ],
+            "move": "pull-out"
+          },
+          "dur": 4.4,
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "ఏ సమాధానమూ రాలేదు. అంతా మళ్లీ నిశ్శబ్దంగా మారింది.",
+              "at": 0.1,
+              "audio_asset": "audio/anandapuram/999cb2ceebc0.wav"
+            },
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 1.1,
+              "to": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "set": "village",
+      "time": "morning",
+      "ambience": "auto",
+      "music": {
+        "mood": "mystery",
+        "intensity": 0.25
+      },
+      "actors": {
+        "grandpa": {
+          "at": "door_front",
+          "face": "right",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "2.1",
+          "dur": 2.1,
+          "camera": {
+            "size": "establishing",
+            "on": [],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "మరుసటి ఉదయం తాతయ్య వరండాలోకి వచ్చి ఒక్కసారిగా ఆగిపోయాడు.",
+              "at": 0.1,
+              "audio_asset": "audio/anandapuram/d30e4cd4fc0f.wav"
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "dur": 3.4,
+          "camera": {
+            "size": "full",
+            "on": [
+              "grandpa"
+            ],
+            "move": "track"
+          },
+          "beats": [
+            {
+              "do": "walk",
+              "who": "grandpa",
+              "at": 0.2,
+              "to": "courtyard_stop",
+              "speed": 0.88,
+              "face": "right"
+            }
+          ]
+        },
+        {
+          "id": "2.3",
+          "camera": {
+            "size": "close",
+            "on": [
+              "grandpa"
+            ]
+          },
+          "dur": 3.0,
+          "beats": [
+            {
+              "say": "grandpa",
+              "text": "అయ్యో! నా మామిడి గంప ఎక్కడ?",
+              "at": 0.1,
+              "expr": "surprised",
+              "audio_asset": "audio/anandapuram/0c7f7a9e2110.wav"
+            },
+            {
+              "do": "look",
+              "who": "grandpa",
+              "at": 1.7,
+              "to": "clue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter2-investigation",
+      "set": "village",
+      "time": "morning",
+      "ambience": "auto",
+      "transition": "cut",
+      "actors": {
+        "grandpa": {
+          "at": "x:1130,y:1120",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "arjun": {
+          "at": "x:1300,y:1135",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "maya": {
+          "at": "x:1470,y:1120",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "kiran": {
+          "at": "x:1650,y:1155",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "bujji": {
+          "at": "x:1120,y:1235",
+          "face": "right",
+          "pose": "sit",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "chapter2.8",
+          "dur": 12.56,
+          "camera": {
+            "size": "full",
+            "on": [
+              "arjun",
+              "grandpa",
+              "clue"
+            ],
+            "move": "pull-out"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "అర్జున్ పరుగెత్తుకుంటూ వచ్చాడు. గంప మాత్రమే కాదు, తోపుడు బండి కూడా కనిపించలేదు. తాడు నేలపై పడిపోయి ఉంది. అక్కడ ఎర్రని గుడ్డ చిన్న ముక్క, రెండు పొడవైన గీతలు కనిపించాయి.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/19e2bdd25dc2.wav"
+            },
+            {
+              "do": "look",
+              "who": "grandpa",
+              "at": 0.4,
+              "to": "clue"
+            }
+          ]
+        },
+        {
+          "id": "chapter2.9",
+          "dur": 3.316,
+          "camera": {
+            "size": "close",
+            "on": [
+              "kiran"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "kiran",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "kiran",
+              "text": "తాతయ్యా! దొంగకు రెండు తోకలున్నాయేమో!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/4b4aa226ddd1.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "kiran",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter2.10",
+          "dur": 5.89,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "maya"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "maya",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "maya",
+              "text": "అవి తోకల గుర్తులు కాదు కిరణ్. జాగ్రత్తగా చూడు. ఇవి చక్రాల గుర్తుల్లా ఉన్నాయి.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/7770208928c4.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "maya",
+              "at": 0.7,
+              "name": "point-down"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter3",
+      "set": "interior",
+      "time": "morning",
+      "ambience": "auto",
+      "music": {
+        "mood": "mystery",
+        "intensity": 0.31
+      },
+      "actors": {
+        "arjun": {
+          "at": "x:1300,y:1135",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "kiran": {
+          "at": "x:1650,y:1155",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "maya": {
+          "at": "x:1470,y:1120",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "chinni": {
+          "at": "x:1500,y:1240",
+          "face": "left",
+          "pose": "sit",
+          "expr": "neutral"
+        },
+        "lakshmi": {
+          "at": "x:930,y:1095",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "bujji": {
+          "at": "x:1120,y:1235",
+          "face": "right",
+          "pose": "sit",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "chapter3.1",
+          "dur": 6.772,
+          "camera": {
+            "size": "establishing",
+            "on": [],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "లక్ష్మి అందరినీ ఇంట్లోకి పిలిచింది. చిన్ని మాత్రం ఒక మూలలో కూర్చుని తలదించుకుంది.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/34eac277046c.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter3.2",
+          "dur": 3.284,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "arjun",
+              "maya"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 0,
+              "to": "maya"
+            },
+            {
+              "say": "arjun",
+              "text": "చిన్ని! నిన్న రాత్రి నువ్వు బయటకు వెళ్లావా?",
+              "at": 0.15,
+              "expr": "curious",
+              "audio_asset": "audio/anandapuram/4e45c2c7b0b5.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "arjun",
+              "at": 0.7,
+              "name": "shrug"
+            }
+          ]
+        },
+        {
+          "id": "chapter3.3",
+          "dur": 3.465,
+          "camera": {
+            "size": "close",
+            "on": [
+              "chinni"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "వెళ్లాను... కానీ నేను పండ్లు దొంగిలించలేదు!",
+              "at": 0.15,
+              "expr": "worried",
+              "audio_asset": "audio/anandapuram/1f8577b7fbbe.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter3.4",
+          "dur": 2.363,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "kiran"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "kiran",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "kiran",
+              "text": "మరి నీకు ఇంత భయం ఎందుకు?",
+              "at": 0.15,
+              "expr": "worried",
+              "audio_asset": "audio/anandapuram/d1ae3e9d5b27.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter3.5",
+          "dur": 4.578,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "chinni",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "ఆ గంప దగ్గరికి వెళ్లాను. ఒక్కసారి వాసన చూశాను. అంతే!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/5e1b19a471fb.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter3.6",
+          "dur": 5.46,
+          "camera": {
+            "size": "close",
+            "on": [
+              "maya"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "maya",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "maya",
+              "text": "ఆధారం లేకుండా ఎవరినీ దొంగ అనకూడదు. మనం ముందు నిజాన్ని తెలుసుకుందాం.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/546c9642d06f.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "maya",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter3.7",
+          "dur": 9.207,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "lakshmi"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "lakshmi",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "lakshmi",
+              "text": "పండుగకు ఇంకా కొద్దిగంటల సమయమే ఉంది. అర్జున్, మాయ, కిరణ్... తాతయ్యతో కలిసి వెళ్లి ఆ బండి ఎక్కడుందో చూడండి.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/4345ded9d5fc.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter3.8",
+          "dur": 5.097,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "arjun",
+              "kiran",
+              "maya",
+              "chinni"
+            ],
+            "move": "pull-out"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "బుజ్జి తలుపు దగ్గర మొరిగింది. దాని నోటిలో ఎర్రని గుడ్డ ముక్క ఉంది.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/b6ddfd0aeda5.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter3.9",
+          "dur": 2.943,
+          "camera": {
+            "size": "close",
+            "on": [
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 0,
+              "to": "maya"
+            },
+            {
+              "say": "arjun",
+              "text": "ఇదిగో! గంప మీద ఉన్న గుడ్డే!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/819545a5f58f.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "arjun",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter4",
+      "set": "lane",
+      "time": "morning",
+      "ambience": "auto",
+      "music": {
+        "mood": "playful",
+        "intensity": 0.31
+      },
+      "actors": {
+        "bujji": {
+          "at": "x:1120,y:1235",
+          "face": "right",
+          "pose": "sit",
+          "expr": "neutral"
+        },
+        "arjun": {
+          "at": "x:1300,y:1135",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "maya": {
+          "at": "x:1470,y:1120",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "kiran": {
+          "at": "x:1650,y:1155",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "chinni": {
+          "at": "x:1500,y:1330",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "grandpa": {
+          "at": "x:1130,y:1120",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "chapter4.1",
+          "dur": 10.391,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "bujji",
+              "arjun",
+              "maya",
+              "grandpa",
+              "chinni"
+            ],
+            "move": "track"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "బుజ్జి నేలను వాసన చూస్తూ ముందుకు నడిచింది. దాని వెనుక పిల్లలు, చిన్ని, తాతయ్య వెళ్లారు. చక్రాల గుర్తులు వీధి మలుపు దాటి మార్కెట్ వైపు వెళ్లాయి.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/8ec7ffb7c555.wav"
+            },
+            {
+              "do": "walk",
+              "who": "bujji",
+              "at": 0.4,
+              "to": "x:1360,y:1235",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "arjun",
+              "at": 1.0,
+              "to": "x:1540,y:1135",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "maya",
+              "at": 1.6,
+              "to": "x:1710,y:1120",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "kiran",
+              "at": 2.1999999999999997,
+              "to": "x:1890,y:1155",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "grandpa",
+              "at": 2.8,
+              "to": "x:1370,y:1120",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "chinni",
+              "at": 0.8,
+              "to": "x:1780,y:1330",
+              "speed": 0.9,
+              "face": "right"
+            }
+          ]
+        },
+        {
+          "id": "chapter4.2",
+          "dur": 2.939,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "kiran",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "kiran",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "kiran",
+              "text": "బుజ్జి నిజంగానే డిటెక్టివ్ అయిపోయింది!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/abf58c997767.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "kiran",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter4.3",
+          "dur": 5.087,
+          "camera": {
+            "size": "close",
+            "on": [
+              "chinni"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "నేను కూడా డిటెక్టివ్‌నే. కానీ నాకు పనిచేయడానికి మధ్య మధ్యలో తినాలి.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/2c454e46c59e.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter4.4",
+          "dur": 3.995,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "maya"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "maya",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "maya",
+              "text": "నిన్న రాత్రి నువ్వు నిజంగా ఏం చేశావో గుర్తు చేసుకో చిన్ని.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/4bdd9bef1894.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "maya",
+              "at": 0.7,
+              "name": "point-down"
+            }
+          ]
+        },
+        {
+          "id": "chapter4.5",
+          "dur": 2.811,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "arjun",
+              "bujji",
+              "chinni"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "చిన్ని కొద్దిసేపు ఆలోచించింది.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/4785aee77de3.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter4.6",
+          "dur": 10.259,
+          "camera": {
+            "size": "close",
+            "on": [
+              "chinni"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "బండి గంట చాలా బాగుంది. దాన్ని మోగిద్దామనుకున్నాను. దగ్గరున్న తాడును లాగాను. అప్పుడు బండి ఒక్కసారిగా ముందుకు కదిలింది! నేను భయపడి ఇంట్లోకి వెళ్లిపోయాను.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/b292950a7075.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "wave"
+            }
+          ]
+        },
+        {
+          "id": "chapter4.7",
+          "dur": 2.779,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 0,
+              "to": "grandpa"
+            },
+            {
+              "say": "arjun",
+              "text": "అంటే నువ్వు తాడును విప్పేశావా!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/8eaeeef75972.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter4.8",
+          "dur": 4.521,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "chinni",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "నాకు తెలియకుండా జరిగిపోయింది. తాతయ్య కోప్పడతారేమో అనుకున్నాను.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/c86a5ac82c45.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "wave"
+            }
+          ]
+        },
+        {
+          "id": "chapter4.9",
+          "dur": 8.546,
+          "camera": {
+            "size": "close",
+            "on": [
+              "grandpa"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "grandpa",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "grandpa",
+              "text": "తప్పు జరిగితే చెప్పాలి చిన్ని. దాచిపెడితే చిన్న సమస్య పెద్దది అవుతుంది. పద, ఇప్పుడు కలిసి వెతుకుదాం.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/33c5f12d90cc.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "grandpa",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter5",
+      "set": "market",
+      "time": "noon",
+      "ambience": "auto",
+      "music": {
+        "mood": "mystery",
+        "intensity": 0.31
+      },
+      "actors": {
+        "dev": {
+          "at": "x:1830,y:1100",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "arjun": {
+          "at": "x:1300,y:1135",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "maya": {
+          "at": "x:1470,y:1120",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "kiran": {
+          "at": "x:1650,y:1155",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "bujji": {
+          "at": "x:1120,y:1235",
+          "face": "right",
+          "pose": "sit",
+          "expr": "neutral"
+        },
+        "grandpa": {
+          "at": "x:1130,y:1120",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "chinni": {
+          "at": "x:1500,y:1330",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "chapter5.1",
+          "dur": 6.665,
+          "camera": {
+            "size": "establishing",
+            "on": [],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "మార్కెట్ దగ్గర దేవ్ కూరగాయల గంపలు దింపుతున్నాడు. పిల్లలు ఆగి తాతయ్య బండి గురించి అడిగారు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/bdc2d8efa738.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter5.2",
+          "dur": 13.552,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "dev",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "dev",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "dev",
+              "text": "ఆ చిన్న గంటున్న బండా? నిన్న రాత్రి నేను ఇంటికి వెళ్తున్నప్పుడు ఈ దారిలో జారుకుంటూ వెళ్లింది. బుజ్జి దాని వెంటే పరిగెత్తింది. నేను పట్టుకోవడానికి వెళ్లేలోపే బండి మలుపు తిరిగి పొలాల వైపు జారింది.",
+              "at": 0.15,
+              "expr": "curious",
+              "audio_asset": "audio/anandapuram/b6e3dfb34020.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "dev",
+              "at": 0.7,
+              "name": "shrug"
+            }
+          ]
+        },
+        {
+          "id": "chapter5.3",
+          "dur": 5.215,
+          "camera": {
+            "size": "close",
+            "on": [
+              "kiran"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "kiran",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "kiran",
+              "text": "బండి తనంతట తానే ఊరు తిరుగుతోందా? దానికి కూడా పండుగ చూడాలని ఉందేమో!",
+              "at": 0.15,
+              "expr": "curious",
+              "audio_asset": "audio/anandapuram/cea8faf6b579.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "kiran",
+              "at": 0.7,
+              "name": "shrug"
+            }
+          ]
+        },
+        {
+          "id": "chapter5.4",
+          "dur": 5.673,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "maya"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "maya",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "maya",
+              "text": "మన వీధి అక్కడి నుంచి పల్లంగా ఉంటుంది. అందుకే తాడు విప్పగానే అది కదిలి ఉండాలి.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/9fcf7e18e685.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter5.5",
+          "dur": 4.308,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "arjun",
+              "grandpa"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 0,
+              "to": "grandpa"
+            },
+            {
+              "say": "arjun",
+              "text": "పదండి! కాలువ దగ్గరికి చేరకముందే బండిని కనుక్కోవాలి!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/3aacf4ab8f03.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "arjun",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter5.6",
+          "dur": 5.289,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "dev",
+              "arjun",
+              "maya",
+              "kiran"
+            ],
+            "move": "pull-out"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "అందరూ పొలాల దారిలో త్వరగా బయలుదేరారు. బుజ్జి ముందుకు పరిగెత్తింది.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/d644e461f5f8.wav"
+            },
+            {
+              "do": "walk",
+              "who": "bujji",
+              "at": 0.3,
+              "to": "x:1340,y:1235",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "arjun",
+              "at": 0.8500000000000001,
+              "to": "x:1520,y:1135",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "maya",
+              "at": 1.4000000000000001,
+              "to": "x:1690,y:1120",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "kiran",
+              "at": 1.9500000000000002,
+              "to": "x:1870,y:1155",
+              "speed": 0.9,
+              "face": "right"
+            },
+            {
+              "do": "walk",
+              "who": "chinni",
+              "at": 0.7,
+              "to": "x:1750,y:1330",
+              "speed": 0.91,
+              "face": "right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter6",
+      "set": "canal",
+      "time": "afternoon",
+      "ambience": "auto",
+      "music": {
+        "mood": "wonder",
+        "intensity": 0.37
+      },
+      "actors": {
+        "arjun": {
+          "at": "x:1300,y:1135",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "maya": {
+          "at": "x:1470,y:1120",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "kiran": {
+          "at": "x:1650,y:1155",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "bujji": {
+          "at": "x:1120,y:1235",
+          "face": "right",
+          "pose": "sit",
+          "expr": "neutral"
+        },
+        "grandpa": {
+          "at": "x:1130,y:1120",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "chinni": {
+          "at": "x:1400,y:1330",
+          "face": "left",
+          "pose": "sit",
+          "expr": "neutral"
+        },
+        "dev": {
+          "at": "x:1830,y:1100",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "deer": {
+          "at": "x:2060,y:1080",
+          "face": "left",
+          "pose": "graze",
+          "expr": "neutral"
+        },
+        "doe": {
+          "at": "x:2450,y:1090",
+          "face": "left",
+          "pose": "graze",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "chapter6.1",
+          "dur": 10.679,
+          "camera": {
+            "size": "establishing",
+            "on": [],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "పచ్చని పొలాల మధ్య చక్రాల గుర్తులు ఒక్కచోట ఆగిపోయాయి. దూరంగా పాత చెట్టు దగ్గర తోపుడు బండి కనిపించింది. కానీ గంప మాత్రం బండిపై లేదు!",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/4de1f39270d5.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.2",
+          "dur": 2.911,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "arjun",
+              "grandpa"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 0,
+              "to": "grandpa"
+            },
+            {
+              "say": "arjun",
+              "text": "గంప ఎక్కడ? పండ్లు కూడా పోయాయా?",
+              "at": 0.15,
+              "expr": "curious",
+              "audio_asset": "audio/anandapuram/7a5f96ee9cba.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "arjun",
+              "at": 0.7,
+              "name": "shrug"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.3",
+          "dur": 3.59,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "grandpa",
+              "bujji",
+              "basket_spot"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "బుజ్జి చెట్టు వెనుకకు వెళ్లి గట్టిగా మొరిగింది.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/81ee09042b89.wav"
+            },
+            {
+              "do": "walk",
+              "who": "bujji",
+              "at": 0.25,
+              "to": "x:1635,y:1225",
+              "speed": 1.1,
+              "face": "right"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.4",
+          "dur": 2.836,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "maya"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "maya",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "maya",
+              "text": "ఆగండి. అక్కడ ఏదో ఉంది!",
+              "at": 0.15,
+              "expr": "curious",
+              "audio_asset": "audio/anandapuram/11f1bcc6f19f.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.5",
+          "dur": 16.027,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "basket_spot",
+              "deer",
+              "doe"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "చెట్టు వెనుక గంప నేలమీద సురక్షితంగా ఉంది. మరికాస్త దూరంలో ఒక చిన్న జింక, దాని తల్లి గడ్డిని మేస్తున్నాయి. గంప మీద ఉన్న ఎర్రని గుడ్డ పక్కనే పడిపోయింది. పక్కనున్న మామిడి చెట్టు నుంచి రాలిన మరో పండు నేల మీద ఉంది.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/be09e5ea2834.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "deer",
+              "at": 1,
+              "name": "graze"
+            },
+            {
+              "do": "gesture",
+              "who": "doe",
+              "at": 3,
+              "name": "graze"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.6",
+          "dur": 1.862,
+          "camera": {
+            "size": "close",
+            "on": [
+              "kiran"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "kiran",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "kiran",
+              "text": "జింకలే దొంగలా?",
+              "at": 0.15,
+              "expr": "curious",
+              "audio_asset": "audio/anandapuram/f96ba594302b.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.7",
+          "dur": 7.888,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "dev"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "dev",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "dev",
+              "text": "కాదు! చూడు, బండి చక్రం చెట్టు వేరుకు తగిలి ఆగింది. గంప కింద పడిపోయింది. పండ్లు అందులోనే ఉన్నాయి.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/c00a0c943baf.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "dev",
+              "at": 0.7,
+              "name": "point-down"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.8",
+          "dur": 3.11,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "grandpa",
+              "bujji",
+              "basket_spot"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "తాతయ్య ఒక్కొక్క పండును లెక్కపెట్టాడు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/bf54b0434b39.wav"
+            },
+            {
+              "do": "look",
+              "who": "grandpa",
+              "at": 0.3,
+              "to": "basket_spot"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.9",
+          "dur": 5.534,
+          "camera": {
+            "size": "close",
+            "on": [
+              "grandpa"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "grandpa",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "grandpa",
+              "text": "ఒకటి... రెండు... పదకొండు... పన్నెండు! అన్నీ ఉన్నాయి!",
+              "at": 0.15,
+              "expr": "happy",
+              "audio_asset": "audio/anandapuram/bf584c265355.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "grandpa",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.10",
+          "dur": 4.695,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "chinni"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "అంటే... బుజ్జి పండ్లను దొంగిలించలేదు. మన గంపను కాపాడింది!",
+              "at": 0.15,
+              "expr": "worried",
+              "audio_asset": "audio/anandapuram/48c829417183.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "wave"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.11",
+          "dur": 5.023,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "arjun",
+              "grandpa"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 0,
+              "to": "grandpa"
+            },
+            {
+              "say": "arjun",
+              "text": "అవును! బుజ్జి రాత్రంతా బండి వెంటే వచ్చి, ఉదయం మనకు దారి చూపించింది.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/c50ddfd701a3.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "arjun",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter6.12",
+          "dur": 11.063,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "grandpa",
+              "bujji",
+              "basket_spot"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "తాతయ్య ఆనందంగా నవ్వాడు. పిల్లలు, దేవ్ కలిసి సురక్షితంగా ఉన్న గంపను తిరిగి బండిపై పెట్టారు. దేవ్ బండిని ఊరి వైపు నడిపించాడు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/a8c1045aa949.wav"
+            },
+            {
+              "do": "emote",
+              "who": "arjun",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "maya",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "kiran",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "bujji",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "grandpa",
+              "at": 0.5,
+              "expr": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter7",
+      "set": "kitchen",
+      "time": "golden",
+      "ambience": "auto",
+      "music": {
+        "mood": "tender",
+        "intensity": 0.37
+      },
+      "actors": {
+        "grandpa": {
+          "at": "x:1130,y:1120",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "arjun": {
+          "at": "x:1300,y:1135",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "maya": {
+          "at": "x:1470,y:1120",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "kiran": {
+          "at": "x:1650,y:1155",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "chinni": {
+          "at": "x:1500,y:1240",
+          "face": "left",
+          "pose": "sit",
+          "expr": "neutral"
+        },
+        "lakshmi": {
+          "at": "x:930,y:1095",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "bujji": {
+          "at": "x:1120,y:1235",
+          "face": "right",
+          "pose": "sit",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "chapter7.1",
+          "dur": 7.113,
+          "camera": {
+            "size": "establishing",
+            "on": [],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "ఊరికి తిరిగి వచ్చేసరికి పండుగకు సమయం దగ్గరపడింది. తాతయ్య పండ్లను శుభ్రం చేసి లక్ష్మికి ఇచ్చాడు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/e118386d316d.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter7.2",
+          "dur": 6.145,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "chinni",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "తాతయ్యా, నా వల్ల మీకు ఇంత కష్టం వచ్చింది. క్షమించండి. నేను ఒక్క పండు కూడా అడగను.",
+              "at": 0.15,
+              "expr": "worried",
+              "audio_asset": "audio/anandapuram/d1d8ec4a8d73.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "wave"
+            }
+          ]
+        },
+        {
+          "id": "chapter7.3",
+          "dur": 7.021,
+          "camera": {
+            "size": "close",
+            "on": [
+              "grandpa"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "grandpa",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "grandpa",
+              "text": "నువ్వు నిజం చెప్పావు కదా! అదే ముఖ్యం. తప్పు తెలుసుకున్నవాడే మంచివాడిగా మారుతాడు.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/82fca6ab35a0.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "grandpa",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter7.4",
+          "dur": 5.457,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "maya"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "maya",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "maya",
+              "text": "మనం ఈ పండ్లతో రసం తయారు చేసి అందరికీ పంచితే ఎలా ఉంటుంది?",
+              "at": 0.15,
+              "expr": "curious",
+              "audio_asset": "audio/anandapuram/5a78572f763d.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "maya",
+              "at": 0.7,
+              "name": "shrug"
+            }
+          ]
+        },
+        {
+          "id": "chapter7.5",
+          "dur": 5.524,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "lakshmi",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "lakshmi",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "lakshmi",
+              "text": "మంచి ఆలోచన! అప్పుడు ఒక్క గంపతో ఊరందరూ ఆనందపడతారు.",
+              "at": 0.15,
+              "expr": "happy",
+              "audio_asset": "audio/anandapuram/5f730a8714b4.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "lakshmi",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter7.6",
+          "dur": 2.203,
+          "camera": {
+            "size": "close",
+            "on": [
+              "chinni"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "మరి నా నాణ్యత పరీక్ష?",
+              "at": 0.15,
+              "expr": "surprised",
+              "audio_asset": "audio/anandapuram/5dd0a9fa36e8.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter7.7",
+          "dur": 4.223,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "kiran"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "kiran",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "kiran",
+              "text": "నీకు ప్రత్యేకంగా ఒక చిన్న గ్లాసు. అదీ మా పర్యవేక్షణలో!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/7c1d5bb6eca3.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter7.8",
+          "dur": 3.967,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "chinni",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "అయ్యో! నాకు పనిచేయడానికి యూనియన్ కావాలి!",
+              "at": 0.15,
+              "expr": "surprised",
+              "audio_asset": "audio/anandapuram/e2fe4575b2f3.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "wave"
+            }
+          ]
+        },
+        {
+          "id": "chapter7.9",
+          "dur": 3.761,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "grandpa",
+              "arjun",
+              "maya",
+              "kiran"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "అందరూ నవ్వుతూ పండుగ ఏర్పాట్లు ప్రారంభించారు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/b6ec09612f46.wav"
+            },
+            {
+              "do": "emote",
+              "who": "grandpa",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "arjun",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "maya",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "kiran",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "chinni",
+              "at": 0.5,
+              "expr": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter8",
+      "set": "festival",
+      "time": "sunset",
+      "ambience": "auto",
+      "music": {
+        "mood": "wonder",
+        "intensity": 0.37
+      },
+      "actors": {
+        "grandpa": {
+          "at": "x:1130,y:1120",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "arjun": {
+          "at": "x:1300,y:1135",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "maya": {
+          "at": "x:1470,y:1120",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "kiran": {
+          "at": "x:1650,y:1155",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "chinni": {
+          "at": "x:1500,y:1240",
+          "face": "left",
+          "pose": "sit",
+          "expr": "neutral"
+        },
+        "lakshmi": {
+          "at": "x:930,y:1095",
+          "face": "right",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "dev": {
+          "at": "x:1830,y:1100",
+          "face": "left",
+          "pose": "stand",
+          "expr": "neutral"
+        },
+        "bujji": {
+          "at": "x:1120,y:1235",
+          "face": "right",
+          "pose": "sit",
+          "expr": "neutral"
+        }
+      },
+      "shots": [
+        {
+          "id": "chapter8.1",
+          "dur": 13.346,
+          "camera": {
+            "size": "establishing",
+            "on": [],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "సాయంత్రం ఆనందపురం పండుగ సందడితో నిండిపోయింది. తాతయ్య, పిల్లలు కలిసి మామిడి రసాన్ని అందరికీ పంచారు. బుజ్జికి పండుగలో ధైర్యవంతుడైన స్నేహితుడనే బహుమతిగా అందమైన కొత్త కాలర్ కట్టారు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/cf63134789b9.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter8.2",
+          "dur": 11.429,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "grandpa",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "grandpa",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "grandpa",
+              "text": "ఈరోజు మన పండ్లు మాత్రమే దొరకలేదు. మనకు మంచి పాఠం కూడా దొరికింది. ఆధారం లేకుండా ఇతరులను తప్పుబట్టకూడదు. తప్పు జరిగితే ధైర్యంగా ఒప్పుకోవాలి.",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/d71ffe1a132c.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "grandpa",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter8.3",
+          "dur": 4.855,
+          "camera": {
+            "size": "close",
+            "on": [
+              "chinni"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "chinni",
+              "at": 0,
+              "to": "arjun"
+            },
+            {
+              "say": "chinni",
+              "text": "నేను ఇంకెప్పుడూ బండి తాడు లాగను! కానీ... గంటను మోగించవచ్చా?",
+              "at": 0.15,
+              "expr": "surprised",
+              "audio_asset": "audio/anandapuram/c040db6576dd.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.7,
+              "name": "nod"
+            }
+          ]
+        },
+        {
+          "id": "chapter8.4",
+          "dur": 2.506,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "do": "look",
+              "who": "arjun",
+              "at": 0,
+              "to": "grandpa"
+            },
+            {
+              "say": "arjun",
+              "text": "బండి కదలకుండా ఉంచి మోగించు!",
+              "at": 0.15,
+              "expr": "neutral",
+              "audio_asset": "audio/anandapuram/167566738d83.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter8.5",
+          "dur": 2.939,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "grandpa",
+              "arjun",
+              "maya",
+              "kiran"
+            ],
+            "move": "push-in"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "చిన్ని జాగ్రత్తగా గంట మోగించింది.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/1f73156697cf.wav"
+            },
+            {
+              "do": "gesture",
+              "who": "chinni",
+              "at": 0.3,
+              "name": "wave"
+            }
+          ]
+        },
+        {
+          "id": "chapter8.6",
+          "dur": 1.4,
+          "camera": {
+            "size": "full",
+            "on": [
+              "chinni",
+              "grandpa"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "sfx": "bell",
+              "at": 0.12,
+              "params": {
+                "f0": 520,
+                "count": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "chapter8.7",
+          "dur": 3.028,
+          "camera": {
+            "size": "wide",
+            "on": [
+              "grandpa",
+              "arjun",
+              "chinni",
+              "maya"
+            ],
+            "move": "pull-out"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "బుజ్జి మొరిగింది. అందరూ నవ్వారు.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/fdf0ccb24763.wav"
+            },
+            {
+              "do": "emote",
+              "who": "grandpa",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "arjun",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "maya",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "kiran",
+              "at": 0.5,
+              "expr": "happy"
+            },
+            {
+              "do": "emote",
+              "who": "chinni",
+              "at": 0.5,
+              "expr": "happy"
+            }
+          ]
+        },
+        {
+          "id": "chapter8.8",
+          "dur": 7.675,
+          "camera": {
+            "size": "establishing",
+            "on": [],
+            "move": "pull-out"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "ఆనందపురంలో ఆ రోజు మామిడి పండ్ల కంటే తీయనైనది స్నేహం, నిజాయితీ అని అందరికీ అర్థమైంది.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/bb9c8acff70d.wav"
+            }
+          ]
+        },
+        {
+          "id": "chapter8.9",
+          "dur": 8.671,
+          "camera": {
+            "size": "medium",
+            "on": [
+              "grandpa",
+              "arjun"
+            ],
+            "move": "static"
+          },
+          "beats": [
+            {
+              "say": "narrator",
+              "text": "నీతి: నిజం తెలుసుకోకుండా ఎవరినీ తప్పుబట్టకూడదు. జరిగిన తప్పును దాచకుండా ఒప్పుకోవడమే నిజమైన ధైర్యం.",
+              "at": 0.15,
+              "audio_asset": "audio/anandapuram/4e40a9e46c46.wav"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "titles": {
+    "open": {
+      "title": "ఆనందపురం – మాయమైన మామిడి గంప",
+      "dur": 5
+    },
+    "end": {
+      "lines": [
+        "నిజాయితీ మన అసలైన సంపద",
+        "ఆనందపురం"
+      ],
+      "dur": 5
+    }
+  }
+}
